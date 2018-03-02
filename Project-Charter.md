@@ -30,20 +30,29 @@ Includes all private and state dental offices, and can also be applied to the wo
 SUCCESS FACTORS
 
 -There is a great need for such an application
+
 -It can always be upgraded
+
 -It is essential for the functioning of each clinic
 
 STAKEHOLDERS
 
 -Project Mentor
+
 -Project Manager
+
 -Project Developers
+
 -Dental Clinics
+
 -Dentists
+
 -Dental Assistants
 
 RISKS/PROBLEM STATEMENTS
 
 -Delay in the realization of tasks of team members, and other stakeholders
+
 -Data protection
+
 
