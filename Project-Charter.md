@@ -5,15 +5,22 @@ The intended audience of the <Dental Office> project charter is the project ment
 
 PROJECT AND PRODUCT OVERVIEW
 
-Project Mentor: Valentina Cupać
 
-Project Manager: Iva Milošević
+| Team roles          | Members             |
+| -----------------   |:-------------------:|
+| Project Manager     | Iva Milošević       |
+| Project Advisor     | Valentina Cupać     |  
+| Developers          | Vladimir Maljm      |
+|                     | Anisja Maljm        |   
 
-Developers: Vladimir Maljm and Anisja Maljm
 
-Start Date: March 2018
+Project Dates:
 
-Anticipated End Date: June 2018
+| Start Date          | End Date            |
+| -----------------   |:-------------------:|
+| March 2018          | June 2018           |
+
+
 
 BUSINESS NEED
 
