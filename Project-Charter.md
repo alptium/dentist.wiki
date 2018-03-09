@@ -10,8 +10,7 @@ PROJECT AND PRODUCT OVERVIEW
 | -----------------   |:-------------------:|
 | Project Manager     | Iva Milošević       |
 | Project Advisor     | Valentina Cupać     |  
-| Developers          | Vladimir Maljm      |
-|                     | Anisja Maljm        |   
+| Developers          | Vladimir Maljm      |  
 
 
 Project Dates:
@@ -62,4 +61,4 @@ RISKS/PROBLEM STATEMENTS
 
 -Data protection
 
-
+========================================================
